@@ -5,6 +5,8 @@ Engineering leader with nearly 20 years of management experience, building plane
 
 #### EMPLOYMENT
 
+10/2026 – present **Advisor @ [spacesheep.dev](https://spacesheep.dev) (YC)**
+
 04/2026 – present **Independent — business-as-code and agentic SDLC (San Francisco Bay Area)**
 
   Advising and consulting for AI startups; running a few ventures as business-as-code on my own open-source platform.
